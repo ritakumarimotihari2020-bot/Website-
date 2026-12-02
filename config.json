@@ -1,10 +1,11 @@
 {
-  "serverName": "Fill server name here",
-  "serverIp": "example.com",
+  "serverName": "Ayanshmc",
+  "serverIp": Java "ayanshmc-54984a.play.shulkerboxes.com"
+              Bedrock "ayanshmc-54984a.in.bedrock.shulkerboxes.com",
   "bedrockPort": 19132,
   "bedrockPlayersCanJoin": true, 
-  "discordLink": "https://discord.gg/S763GafZPR",
-  "logoPath": "logo.jpg",
+  "discordLink": "",
+  "logoPath": "file_000000008bfc820895bcc95487490e69.png",
   "defaultColour": "red",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
